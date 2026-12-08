@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Little Rice Ball</title>
+<style>
+  :root {
+    --ink: #211C16;
+    --ink-soft: #5C5349;
+    --paper: #F7F1E5;
+    --card: #FFFCF6;
+    --accent: #C94B32;
+    --hairline: rgba(33,28,22,0.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #F1E9DC;
+      --ink-soft: #A99E90;
+      --paper: #14110D;
+      --card: #1F1B16;
+      --accent: #E0664A;
+      --hairline: rgba(241,233,220,0.14);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 24px 96px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header { margin-bottom: 40px; }
+  h1 { font-size: 30px; line-height: 1.3; margin: 0 0 10px; letter-spacing: -0.01em; }
+  .updated { color: var(--ink-soft); font-size: 14px; margin: 0; }
+  .lede {
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 20px 22px;
+    margin: 0 0 36px;
+    font-size: 15.5px;
+  }
+  .lede strong { color: var(--accent); }
+  h2 {
+    font-size: 19px;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-size: 15px; }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--hairline);
+    vertical-align: top;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+  th:first-child, td:first-child {
+    min-width: 5.5em;
+    white-space: nowrap;
+  }
+  @media (max-width: 560px) {
+    table { display: block; }
+    tbody { display: block; }
+    tr {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 8px;
+      margin-bottom: 12px;
+      padding: 4px 0;
+    }
+    tr:first-child { display: none; }
+    th { display: none; }
+    td {
+      display: block;
+      border: none;
+      padding: 8px 16px;
+      white-space: normal;
+    }
+    td::before {
+      content: attr(data-label);
+      display: block;
+      color: var(--ink-soft);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 2px;
+    }
+    td:first-child { white-space: normal; min-width: 0; }
+  }
+  th {
+    font-weight: 600;
+    color: var(--ink-soft);
+    font-size: 13.5px;
+    letter-spacing: 0.02em;
+  }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+    color: var(--ink-soft);
+    font-size: 13.5px;
+  }
+  .lang-switch { margin-top: 12px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Little Rice Ball · Last updated: December 7, 2026</p>
+</header>
+
+<p class="lede">
+  <strong>In one sentence:</strong> Little Rice Ball does not collect, upload, or share
+  any personal data. Everything you record stays on your own iPhone.
+</p>
+
+<h2>1. Information We Collect</h2>
+
+<p><strong>We collect nothing.</strong></p>
+
+<p>This app has no server, makes no network requests, and bundles no third-party
+analytics, advertising, or tracking SDKs. Everything you enter is stored locally.</p>
+
+<h2>2. Where Your Data Lives</h2>
+
+<p>The following is stored inside this app's sandbox on your iPhone, accessible only to this app:</p>
+
+<table>
+  <tr>
+    <th>Data</th>
+    <th>Contents</th>
+    <th>Storage</th>
+  </tr>
+  <tr>
+    <td data-label="Data">Baby profile</td>
+    <td data-label="Contents">Nickname, birth date, sex</td>
+    <td data-label="Storage">Local UserDefaults</td>
+  </tr>
+  <tr>
+    <td data-label="Data">Growth records</td>
+    <td data-label="Contents">Feeding, sleep, care, temperature, medication, vaccine reactions, solid foods, checkups, growth measurements</td>
+    <td data-label="Storage">Local SwiftData database</td>
+  </tr>
+  <tr>
+    <td data-label="Data">Photo album</td>
+    <td data-label="Contents">Photos and text you add manually or sync from your system photo library</td>
+    <td data-label="Storage">Local SwiftData database</td>
+  </tr>
+  <tr>
+    <td data-label="Data">Preferences</td>
+    <td data-label="Contents">Reminder times, white-noise volume, language</td>
+    <td data-label="Storage">Local UserDefaults</td>
+  </tr>
+</table>
+
+<p>This data <strong>never leaves your device</strong> unless you export it yourself.</p>
+
+<h2>3. Photo Library Access</h2>
+
+<p>The app requests Photo Library access for one purpose only:
+<strong>to import baby photos you select into the in-app album</strong>.</p>
+
+<ul>
+  <li>Reads only photos within the scope you authorize</li>
+  <li>Never modifies or deletes your photos</li>
+  <li>Never uploads photos anywhere</li>
+  <li>You can revoke access anytime in Settings → Little Rice Ball → Photos</li>
+</ul>
+
+<h2>4. Notification Permission</h2>
+
+<p>The app requests notification permission to deliver reminders you set yourself
+(feeding intervals, vaccinations, daily parenting tips).</p>
+
+<p>All notifications are scheduled locally on your device and
+<strong>never pass through any server</strong>. You can disable them in the app or in system settings.</p>
+
+<h2>5. Export and Backup</h2>
+
+<p>The app offers an "Export All Data" feature that produces a JSON file (including photos).</p>
+
+<p><strong>Whether to export, and who to send it to, is entirely your choice.</strong>
+Once you share the file through Files, Messages, or any other channel, it leaves this
+app's control — please keep it safe.</p>
+
+<h2>6. Deleting Data</h2>
+
+<ul>
+  <li><strong>Delete a single record:</strong> long-press the record in any list → Delete</li>
+  <li><strong>Delete a baby profile:</strong> Profile page → Delete Baby — this also removes all of that baby's records</li>
+  <li><strong>Delete everything:</strong> uninstall the app</li>
+</ul>
+
+<p>Because we have no server, <strong>there are no leftover cloud copies</strong> — deletion is final.</p>
+
+<h2>7. Children's Privacy</h2>
+
+<p>This app is designed for parents to record their own child's growth data.</p>
+
+<p>No account is required. We do not collect children's names (the "nickname" field is
+optional and can be anything), nor location, contact details, or any other personally
+identifying information.</p>
+
+<p>Everything stays on the parent's own device. We have no way to access it.</p>
+
+<h2>8. Third-Party Services</h2>
+
+<p><strong>This app integrates no third-party SDKs.</strong></p>
+
+<p>Specifically: no ad networks, no analytics, no crash reporting, no social login,
+no payment SDKs.</p>
+
+<h2>9. Health Information</h2>
+
+<p>Parenting guidance and health tips in the app are compiled from public sources
+including China's National Health Commission, the World Health Organization (WHO),
+and the American Academy of Pediatrics (AAP). They are
+<strong>for general reference only, do not constitute medical advice, and are not a
+substitute for professional diagnosis or treatment</strong>.</p>
+
+<p>Health data you record (temperature, medication, growth) likewise stays on your device
+and is never used for research, commercial purposes, or shared with third parties.</p>
+
+<h2>10. Changes to This Policy</h2>
+
+<p>If a future version adds features that require network access or data collection
+(for example, optional cloud sync), we will update this policy beforehand and notify you
+in the app. <strong>Such features will be off by default and require your explicit opt-in.</strong></p>
+
+<h2>11. Contact</h2>
+
+<p>Questions about this privacy policy:</p>
+
+<p><a href="mailto:953133774@qq.com">953133774@qq.com</a></p>
+
+<footer>
+  <p>Little Rice Ball · Version 1.7.48</p>
+  <p class="lang-switch"><a href="index.html">中文版</a></p>
+</footer>
+
+</main>
+</body>
+</html>

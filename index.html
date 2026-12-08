@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 小糯米成长记</title>
+<style>
+  :root {
+    --ink: #211C16;
+    --ink-soft: #5C5349;
+    --paper: #F7F1E5;
+    --card: #FFFCF6;
+    --accent: #C94B32;
+    --hairline: rgba(33,28,22,0.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #F1E9DC;
+      --ink-soft: #A99E90;
+      --paper: #14110D;
+      --card: #1F1B16;
+      --accent: #E0664A;
+      --hairline: rgba(241,233,220,0.14);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 24px 96px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header { margin-bottom: 40px; }
+  h1 {
+    font-size: 30px;
+    line-height: 1.3;
+    margin: 0 0 10px;
+    letter-spacing: -0.01em;
+  }
+  .updated {
+    color: var(--ink-soft);
+    font-size: 14px;
+    margin: 0;
+  }
+  .lede {
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 20px 22px;
+    margin: 0 0 36px;
+    font-size: 15.5px;
+  }
+  .lede strong { color: var(--accent); }
+  h2 {
+    font-size: 19px;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0 20px;
+    font-size: 15px;
+    table-layout: auto;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--hairline);
+    vertical-align: top;
+    word-break: normal;
+    overflow-wrap: break-word;
+  }
+  /* 第一列（数据类型）保持最小可读宽度，避免被挤成竖排 */
+  th:first-child, td:first-child {
+    min-width: 5.5em;
+    white-space: nowrap;
+  }
+  /* 窄屏下表格改为卡片式堆叠 */
+  @media (max-width: 560px) {
+    table { display: block; }
+    tbody { display: block; }
+    tr {
+      display: block;
+      background: var(--card);
+      border: 1px solid var(--hairline);
+      border-radius: 8px;
+      margin-bottom: 12px;
+      padding: 4px 0;
+    }
+    tr:first-child { display: none; }  /* 表头行隐藏 */
+    th { display: none; }
+    td {
+      display: block;
+      border: none;
+      padding: 8px 16px;
+      white-space: normal;
+    }
+    td::before {
+      content: attr(data-label);
+      display: block;
+      color: var(--ink-soft);
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 2px;
+    }
+    td:first-child { white-space: normal; min-width: 0; }
+  }
+  th {
+    font-weight: 600;
+    color: var(--ink-soft);
+    font-size: 13.5px;
+    letter-spacing: 0.02em;
+  }
+  code {
+    font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+    color: var(--ink-soft);
+    font-size: 13.5px;
+  }
+  .lang-switch { margin-top: 12px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>隐私政策</h1>
+  <p class="updated">小糯米成长记 · 最后更新：2026 年 12 月 7 日</p>
+</header>
+
+<p class="lede">
+  <strong>一句话说明：</strong>小糯米成长记不收集、不上传、不共享任何个人数据。
+  你的所有记录只保存在你自己的 iPhone 上。
+</p>
+
+<h2>一、我们收集哪些信息</h2>
+
+<p><strong>我们不收集任何信息。</strong></p>
+
+<p>本 App 没有服务器，不发起任何网络请求，也不包含任何第三方分析、广告或统计 SDK。
+你在 App 中录入的所有内容，全部保存在本机。</p>
+
+<h2>二、你录入的数据存在哪里</h2>
+
+<p>以下数据保存在你 iPhone 上本 App 的沙盒目录内，仅本 App 可访问：</p>
+
+<table>
+  <tr>
+    <th>数据类型</th>
+    <th>内容</th>
+    <th>存储位置</th>
+  </tr>
+  <tr>
+    <td data-label="数据">宝宝档案</td>
+    <td data-label="内容">小名、出生日期、性别</td>
+    <td data-label="位置">本机 UserDefaults</td>
+  </tr>
+  <tr>
+    <td data-label="数据">成长记录</td>
+    <td data-label="内容">喂养、睡眠、日常护理、体温、用药、疫苗反应、辅食、体检、生长数据</td>
+    <td data-label="位置">本机 SwiftData 数据库</td>
+  </tr>
+  <tr>
+    <td data-label="数据">成长相册</td>
+    <td data-label="内容">你主动添加或从系统相册同步的照片、文字</td>
+    <td data-label="位置">本机 SwiftData 数据库</td>
+  </tr>
+  <tr>
+    <td data-label="数据">偏好设置</td>
+    <td data-label="内容">提醒时间、白噪音音量、语言等</td>
+    <td data-label="位置">本机 UserDefaults</td>
+  </tr>
+</table>
+
+<p>这些数据<strong>不会离开你的设备</strong>，除非你主动导出。</p>
+
+<h2>三、相册权限</h2>
+
+<p>App 需要「相册」权限，用途只有一个：<strong>把你选中的宝宝照片导入成长相册</strong>。</p>
+
+<ul>
+  <li>只读取你授权范围内的照片</li>
+  <li>不会修改或删除你的任何照片</li>
+  <li>不会上传照片到任何地方</li>
+  <li>你可以随时在「设置 → 小糯米成长记 → 照片」中关闭该权限</li>
+</ul>
+
+<h2>四、通知权限</h2>
+
+<p>App 需要「通知」权限，用于发送你主动设置的提醒（喂养间隔、疫苗接种、每日育儿要点）。</p>
+
+<p>这些通知全部由本机定时触发，<strong>不经过任何服务器</strong>。你可以在 App 内或系统设置中随时关闭。</p>
+
+<h2>五、数据导出与备份</h2>
+
+<p>App 提供「导出全部数据」功能，会生成一个 JSON 文件（含照片）。</p>
+
+<p><strong>是否导出、导出后发给谁，完全由你决定。</strong>一旦你通过「文件」「微信」等方式把文件发出去，
+该文件就脱离了本 App 的控制，请自行注意保管。</p>
+
+<h2>六、数据删除</h2>
+
+<ul>
+  <li><strong>删除单条记录：</strong>在记录列表长按该条记录 → 删除</li>
+  <li><strong>删除某个宝宝：</strong>档案页 → 删除宝宝，会同时清空该宝宝的全部记录</li>
+  <li><strong>删除全部数据：</strong>卸载 App 即可彻底清除本机所有数据</li>
+</ul>
+
+<p>由于我们没有服务器，<strong>不存在「云端残留副本」</strong>——删除就是真的删除。</p>
+
+<h2>七、儿童隐私</h2>
+
+<p>本 App 供家长记录自己孩子的成长数据使用。</p>
+
+<p>App 不要求注册账号，不收集儿童姓名（「小名」可以随便填，甚至不填），
+不收集位置、联系方式、身份证件等任何可识别个人身份的信息。</p>
+
+<p>所有内容仅保存在家长自己的设备上，我们无法访问。</p>
+
+<h2>八、第三方服务</h2>
+
+<p><strong>本 App 不集成任何第三方 SDK。</strong></p>
+
+<p>具体来说：没有广告平台、没有数据分析工具、没有崩溃上报服务、
+没有社交登录、没有支付 SDK。</p>
+
+<h2>九、健康相关信息</h2>
+
+<p>App 内的育儿知识与健康提示参考国家卫健委、世界卫生组织（WHO）、
+美国儿科学会（AAP）等公开资料整理，<strong>仅供日常参考，不构成医疗建议，
+不能替代专业医生的诊断与治疗</strong>。</p>
+
+<p>你录入的体温、用药、生长等健康数据同样只保存在本机，
+不会用于任何研究、商业用途或与第三方共享。</p>
+
+<h2>十、政策变更</h2>
+
+<p>如果未来本 App 增加需要联网或收集数据的功能（例如可选的云同步），
+我们会在更新前修改本政策，并在 App 内明确告知，
+<strong>且这类功能默认关闭、需你主动开启</strong>。</p>
+
+<h2>十一、联系我们</h2>
+
+<p>如对本隐私政策有任何疑问，请联系：</p>
+
+<p><a href="mailto:953133774@qq.com">953133774@qq.com</a></p>
+
+<footer>
+  <p>小糯米成长记 · 版本 1.7.48</p>
+  <p class="lang-switch"><a href="en.html">English version</a></p>
+</footer>
+
+</main>
+</body>
+</html>
