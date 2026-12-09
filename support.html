@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持 · 小糯米成长记</title>
+<style>
+  :root {
+    --ink: #211C16;
+    --ink-soft: #5C5349;
+    --paper: #F7F1E5;
+    --card: #FFFCF6;
+    --accent: #C94B32;
+    --hairline: rgba(33,28,22,0.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #F1E9DC;
+      --ink-soft: #A99E90;
+      --paper: #14110D;
+      --card: #1F1B16;
+      --accent: #E0664A;
+      --hairline: rgba(241,233,220,0.14);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 24px 96px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header { margin-bottom: 40px; }
+  h1 { font-size: 30px; line-height: 1.3; margin: 0 0 10px; letter-spacing: -0.01em; }
+  .updated { color: var(--ink-soft); font-size: 14px; margin: 0; }
+  .lede {
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 20px 22px;
+    margin: 0 0 36px;
+    font-size: 15.5px;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  h3 { font-size: 16px; margin: 24px 0 8px; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+  code {
+    font: 14px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: 4px;
+    padding: 1px 5px;
+  }
+  .contact {
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: 10px;
+    padding: 22px 24px;
+    margin: 20px 0 32px;
+  }
+  .contact p { margin: 0; }
+  .contact a { font-size: 18px; font-weight: 600; }
+  details {
+    border-bottom: 1px solid var(--hairline);
+    padding: 14px 0;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::before {
+    content: "＋";
+    color: var(--accent);
+    margin-right: 8px;
+    font-weight: 400;
+  }
+  details[open] summary::before { content: "－"; }
+  details p { margin: 10px 0 0; color: var(--ink-soft); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+    color: var(--ink-soft);
+    font-size: 13.5px;
+  }
+  .lang-switch { margin-top: 12px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>支持</h1>
+  <p class="updated">小糯米成长记 · 最后更新：2026 年 12 月 9 日</p>
+</header>
+
+<p class="lede">
+  遇到问题、有功能建议，或者只是想说说用得怎么样 —— 都欢迎直接发邮件。
+  这个 App 是一个人做的，每一封都会看。
+</p>
+
+<div class="contact">
+  <p>联系邮箱</p>
+  <p><a href="mailto:953133774@qq.com">953133774@qq.com</a></p>
+</div>
+
+<h2>常见问题</h2>
+
+<details>
+  <summary>我的数据会上传到服务器吗？</summary>
+  <p>不会。这个 App 完全没有服务器，不联网，也不含任何第三方 SDK。
+  你录入的所有内容只保存在你自己的 iPhone 上。</p>
+</details>
+
+<details>
+  <summary>换手机了，数据怎么迁移？</summary>
+  <p>两种方式：<br>
+  1. 用 iPhone 自带的「快速开始」或 iCloud 备份整机迁移，App 数据会一起过去；<br>
+  2. 在「宝宝档案」页使用「导出全部数据（JSON）」，把文件存到「文件」App，
+  再在新手机上用「从备份恢复」导入。</p>
+</details>
+
+<details>
+  <summary>删除 App 后数据还在吗？</summary>
+  <p>不在。删除 App 会一并删除本机上的所有记录，没有云端副本。
+  如果以后可能还想看，请先导出备份。</p>
+</details>
+
+<details>
+  <summary>为什么「今天怎么育儿」不显示内容？</summary>
+  <p>这个模块按宝宝月龄推荐内容，覆盖 0-3 岁。
+  如果宝宝还没出生（预产期在未来），或者已超过 3 岁，这里会是空的。</p>
+</details>
+
+<details>
+  <summary>疫苗计划只到 6 岁，之后呢？</summary>
+  <p>App 收录的是国家免疫规划的儿童常规接种程序，到 6 岁为止。
+  6 岁之后的接种建议请咨询当地接种门诊。</p>
+</details>
+
+<details>
+  <summary>可以同时记录多个宝宝吗？</summary>
+  <p>可以。在「宝宝档案」页可以添加多个宝宝，各宝宝的记录互相独立。</p>
+</details>
+
+<details>
+  <summary>相册同步没有导入照片</summary>
+  <p>请检查：<br>
+  1. 是否在「设置 → 小糯米成长记 → 照片」中允许了访问；<br>
+  2. 手机相册最近 30 天内是否有照片（同步只导入最近 30 天）。</p>
+</details>
+
+<details>
+  <summary>提醒没有响</summary>
+  <p>请检查「设置 → 通知 → 小糯米成长记」是否允许通知，
+  以及 App 内「通知与提醒」页的提醒是否处于开启状态。
+  另外，低电量模式下系统可能延迟推送。</p>
+</details>
+
+<h2>关于健康内容</h2>
+
+<p>
+  App 内的育儿知识和健康提示参考国家卫健委、世界卫生组织（WHO）、
+  美国儿科学会（AAP）等公开资料整理，<strong>仅供日常参考，不构成医疗建议，
+  不能替代专业医生的诊断与治疗</strong>。
+</p>
+
+<p>
+  宝宝出现发热、精神差、拒奶、抽搐、呼吸急促等异常情况，请立即就医。
+</p>
+
+<h2>反馈问题时请附上</h2>
+
+<ul>
+  <li>iPhone 型号与 iOS 版本（设置 → 通用 → 关于本机）</li>
+  <li>App 版本（App 内「宝宝档案」页底部）</li>
+  <li>问题出现在哪个页面、做了什么操作</li>
+  <li>如果有截图更好</li>
+</ul>
+
+<footer>
+  <p>小糯米成长记 · 版本 1.7.49</p>
+  <p class="lang-switch"><a href="support-en.html">English version</a> · <a href="index.html">隐私政策</a></p>
+</footer>
+
+</main>
+</body>
+</html>
