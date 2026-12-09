@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Little Rice Ball</title>
+<style>
+  :root {
+    --ink: #211C16;
+    --ink-soft: #5C5349;
+    --paper: #F7F1E5;
+    --card: #FFFCF6;
+    --accent: #C94B32;
+    --hairline: rgba(33,28,22,0.12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #F1E9DC;
+      --ink-soft: #A99E90;
+      --paper: #14110D;
+      --card: #1F1B16;
+      --accent: #E0664A;
+      --hairline: rgba(241,233,220,0.14);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 24px 96px;
+    background: var(--paper);
+    color: var(--ink);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header { margin-bottom: 40px; }
+  h1 { font-size: 30px; line-height: 1.3; margin: 0 0 10px; letter-spacing: -0.01em; }
+  .updated { color: var(--ink-soft); font-size: 14px; margin: 0; }
+  .lede {
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 20px 22px;
+    margin: 0 0 36px;
+    font-size: 15.5px;
+  }
+  h2 {
+    font-size: 19px;
+    margin: 40px 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--hairline);
+  }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+  .contact {
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-radius: 10px;
+    padding: 22px 24px;
+    margin: 20px 0 32px;
+  }
+  .contact p { margin: 0; }
+  .contact a { font-size: 18px; font-weight: 600; }
+  details { border-bottom: 1px solid var(--hairline); padding: 14px 0; }
+  summary { cursor: pointer; font-weight: 600; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before {
+    content: "＋";
+    color: var(--accent);
+    margin-right: 8px;
+    font-weight: 400;
+  }
+  details[open] summary::before { content: "－"; }
+  details p { margin: 10px 0 0; color: var(--ink-soft); }
+  footer {
+    margin-top: 56px;
+    padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+    color: var(--ink-soft);
+    font-size: 13.5px;
+  }
+  .lang-switch { margin-top: 12px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>Support</h1>
+  <p class="updated">Little Rice Ball · Last updated: December 9, 2026</p>
+</header>
+
+<p class="lede">
+  Found a bug, have a feature idea, or just want to say how it's going —
+  email me directly. This app is built by one person, and I read every message.
+</p>
+
+<div class="contact">
+  <p>Contact</p>
+  <p><a href="mailto:953133774@qq.com">953133774@qq.com</a></p>
+</div>
+
+<h2>Frequently asked</h2>
+
+<details>
+  <summary>Does my data go to a server?</summary>
+  <p>No. The app has no server, no network access, and no third-party SDKs.
+  Everything you record stays on your own iPhone.</p>
+</details>
+
+<details>
+  <summary>I got a new phone — how do I move my data?</summary>
+  <p>Two ways:<br>
+  1. Use iPhone's Quick Start or an iCloud device backup — the app's data moves with it;<br>
+  2. On the Profile page, use "Export All Data (JSON)", save the file to Files,
+  then import it on the new phone with "Restore from Backup".</p>
+</details>
+
+<details>
+  <summary>If I delete the app, is my data gone?</summary>
+  <p>Yes. Deleting the app removes all records on the device. There is no cloud copy.
+  Export a backup first if you might want them later.</p>
+</details>
+
+<details>
+  <summary>Why is "What to do today" empty?</summary>
+  <p>That section recommends content by your baby's age, covering 0-3 years.
+  If your baby isn't born yet (due date in the future) or is over 3, it will be empty.</p>
+</details>
+
+<details>
+  <summary>The vaccine schedule stops at age 6 — what then?</summary>
+  <p>The app covers the national childhood immunization schedule through age 6.
+  For anything beyond that, please consult your local clinic.</p>
+</details>
+
+<details>
+  <summary>Can I track more than one baby?</summary>
+  <p>Yes. Add multiple babies on the Profile page; each baby's records are kept separate.</p>
+</details>
+
+<details>
+  <summary>Photo sync didn't import anything</summary>
+  <p>Please check:<br>
+  1. Whether photo access is allowed in Settings → Little Rice Ball → Photos;<br>
+  2. Whether there are photos from the last 30 days (sync only imports the past 30 days).</p>
+</details>
+
+<details>
+  <summary>Reminders aren't firing</summary>
+  <p>Check that notifications are allowed in Settings → Notifications → Little Rice Ball,
+  and that reminders are enabled on the app's Notifications page.
+  Low Power Mode can also delay delivery.</p>
+</details>
+
+<h2>About health information</h2>
+
+<p>
+  Parenting guidance and health tips in this app are compiled from public sources
+  including the World Health Organization (WHO), the American Academy of Pediatrics (AAP),
+  and China's National Health Commission. They are
+  <strong>for general reference only, do not constitute medical advice, and are not a
+  substitute for professional diagnosis or treatment</strong>.
+</p>
+
+<p>
+  If your baby has a fever, is unusually lethargic, refuses to feed, has a seizure,
+  or is breathing rapidly — seek medical care immediately.
+</p>
+
+<h2>When reporting a problem, please include</h2>
+
+<ul>
+  <li>iPhone model and iOS version (Settings → General → About)</li>
+  <li>App version (bottom of the Profile page)</li>
+  <li>Which screen, and what you did</li>
+  <li>A screenshot if possible</li>
+</ul>
+
+<footer>
+  <p>Little Rice Ball · Version 1.7.49</p>
+  <p class="lang-switch"><a href="support.html">中文版</a> · <a href="en.html">Privacy Policy</a></p>
+</footer>
+
+</main>
+</body>
+</html>
